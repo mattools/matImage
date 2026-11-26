@@ -11221,19 +11221,20 @@ CC structure
 \end_layout
 
 \begin_layout Section
-Label image processing
+Region processing
 \end_layout
 
 \begin_layout Standard
-Several functions are devoted to the processing regions represented either as binary images (single region) or as label maps (a collection of regions).
+A collection of functions for filtering images representing one or several regions.
 \end_layout
 
 \begin_layout Subsection
-Label map edition
+Region selection
 \end_layout
 
 \begin_layout Standard
 Process the input label map to retrieve or remove a specific selection of regions.
+ Several functions accept input image given either as a binary image (single region) or a a label map image (a collection of regions).
 \end_layout
 
 \begin_layout Minisec
@@ -11594,50 +11595,6 @@ Keeps the largest region within a label map.
  or CC structures.
 \end_layout
 
-\begin_layout Minisec
-imCropLabel
-\begin_inset Index ind
-range none
-pageformat default
-status collapsed
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-cropLabel
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-@
-\end_layout
-
-\end_inset
-
-imCropLabel
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Extracts the portion of image that contains the region corresponding to the specified label.
-\end_layout
-
 \begin_layout Subsection
 Region merge
 \end_layout
@@ -11737,6 +11694,50 @@ Utilities
 
 \begin_layout Standard
 Utility functions for the management of label maps.
+\end_layout
+
+\begin_layout Minisec
+imCropLabel
+\begin_inset Index ind
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+cropLabel
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+@
+\end_layout
+
+\end_inset
+
+imCropLabel
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Extracts the portion of image that contains the region corresponding to the specified label.
 \end_layout
 
 \begin_layout Minisec

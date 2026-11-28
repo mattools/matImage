@@ -6,7 +6,7 @@ function res = imGaussianFilter(img, kernelSize, sigma, varargin)
 %   by SIZE and SIGMA.
 %   IMG is the input image, 
 %   SIZE is the size of the convolution kernel, either as a scalar, or as a
-%   1-by-ND row vector containging size in the X, Y, and eventually z
+%   1-by-ND row vector containing size in the X, Y, and eventually z
 %   direction. Default is 3.
 %   SIGMA is the width of the kernel, either as a scalar (the same sigma
 %   will be used in each direction), or as a row vector containing sigmax,
@@ -49,7 +49,7 @@ function res = imGaussianFilter(img, kernelSize, sigma, varargin)
 
 % ------
 % Author: David Legland
-% e-mail: david.legland@inra.fr
+% e-mail: david.legland@inrae.fr
 % Created: 2010-11-09,    using Matlab 7.9.0.529 (R2009b)
 % Copyright 2010 INRA - Cepia Software Platform.
 

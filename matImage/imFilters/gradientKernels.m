@@ -24,7 +24,7 @@ function [kx, ky] = gradientKernels(sigma)
 % Copyright 2022 INRAE.
 
 if nargin == 0 || sigma == 0
-    % Default case: normalised sobel matrix
+    % Default case: normalized sobel matrix
     kx = fspecial('sobel')' / 8;
     
 else

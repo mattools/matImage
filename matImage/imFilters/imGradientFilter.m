@@ -5,7 +5,7 @@ function varargout = imGradientFilter(img, varargin)
 %   [DX, DY, DZ] = imGradientFilter(IMG);
 %   Compute the components of the gradient vector of a 2D or a 3D image.
 %   The gradient is computed in each orthogonal direction by using
-%   normalised Sobel filters. 
+%   normalized Sobel filters. 
 %   For a 2D image, gradient magnitude and angle can be computed from:
 %   MAG = hypot(DX, DY);
 %   ANGLE = atan2(DY, DX);
@@ -98,7 +98,7 @@ if ~isempty(ind)
     end
 end
 
-% default filter for gradient: normalised sobel
+% default filter for gradient: normalized sobel
 if verbose
     disp('init kernels');
 end

@@ -7,7 +7,7 @@ function [circle, labels] = imInscribedCircle(lbl, varargin)
 %
 %   CIRC = imInscribedCircle(IMG, SPACING)
 %   CIRC = imInscribedCircle(IMG, SPACING, ORIGIN)
-%   Takes into account the spatical calibration to compute the results in
+%   Takes into account the spatial calibration to compute the results in
 %   physical units. Both SPACING and ORIGIN are 1-by-2 row vectors, that
 %   correspond to the spacing between pixels and to the position of the
 %   first pixel, respectively.
@@ -18,7 +18,7 @@ function [circle, labels] = imInscribedCircle(lbl, varargin)
 %
 %
 %   Example
-%   % Draw a commplex particle together with its enclosing circle
+%   % Draw a complex particle together with its enclosing circle
 %     img = imFillHoles(imread('circles.png'));
 %     imshow(img); hold on;
 %     circ = imInscribedCircle(img);
@@ -33,12 +33,12 @@ function [circle, labels] = imInscribedCircle(lbl, varargin)
 %     drawCircle(circles, 'LineWidth', 2, 'Color', 'g');
 %
 %   See also
-%     drawCircle, imEnclosingCircle, imInertiaEllipse, imInscribedBall
+%     drawCircle, imEnclosingCircle, imEquivalentEllipse, imInscribedBall
 %
 
 % ------
 % Author: David Legland
-% e-mail: david.legland@inra.fr
+% e-mail: david.legland@inrae.fr
 % Created: 2012-07-08,    using Matlab 7.9.0.529 (R2009b)
 % Copyright 2012 INRA - Cepia Software Platform.
 

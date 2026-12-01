@@ -20,7 +20,7 @@ function res = imSeparateParticles(img, varargin)
  
 % ------
 % Author: David Legland
-% e-mail: david.legland@nantes.inra.fr
+% e-mail: david.legland@inrae.fr
 % Created: 2015-08-25,    using Matlab 8.5.0.197613 (R2015a)
 % Copyright 2015 INRA - Cepia Software Platform.
 
@@ -31,7 +31,7 @@ elseif ndims(img) == 3
     conn = 6;
 end
 
-% choose dymanic value
+% choose dynamic value
 dyn = 2;
 if ~isempty(varargin)
     dyn = varargin{1};

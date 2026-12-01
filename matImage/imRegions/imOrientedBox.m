@@ -40,7 +40,7 @@ function [rect, labels] = imOrientedBox(img, varargin)
 %     drawOrientedBox(boxes, 'linewidth', 2, 'color', 'g');
 %
 %   See also
-%     imFeretDiameter, imInertiaEllipse, imMaxFeretDiameter
+%     imFeretDiameter, imEquivalentEllipse, imMaxFeretDiameter
 
 % ------
 % Author: David Legland

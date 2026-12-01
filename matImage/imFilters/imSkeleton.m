@@ -4,8 +4,11 @@ function res = imSkeleton(img, varargin)
 %   SK = imSkeleton(IMG)
 %   Computes the skeleton of the binary image IMG. The skeleton is computed
 %   by iterative homothopic thinning of the input image.
-%   Basically, this is just a wrapper for the "bwmorph" function. If the
-%   "bwskel" function (introduced in 2018) is found, it is used instead.
+%   Basically, this is just a wrapper for the "bwskel" function (introduced
+%   in 2018).
+%
+%   SK = imSkeleton(LBL)
+%   Computes the skeleton for each region within the label map image LBL. 
 %
 %   Example
 %     img = imread('circles.png');
@@ -23,8 +26,12 @@ function res = imSkeleton(img, varargin)
 % Created: 2012-05-16,    using Matlab 7.9.0.529 (R2009b)
 % Copyright 2012 INRA - Cepia Software Platform.
 
-if exist('bwskel', 'file')
+if islogical(img)
+    % process binary image
     res = bwskel(img);
 else
-    res = bwmorph(img, 'thin', Inf);
+    % process label map image
+    skel = bwskel(img > 0);
+    res = img;
+    res(~skel) = 0;
 end

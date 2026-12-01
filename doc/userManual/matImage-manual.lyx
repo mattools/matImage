@@ -4769,7 +4769,7 @@ minitoc
 \end_layout
 
 \begin_layout Section
-Shape operators
+Image shape operators
 \end_layout
 
 \begin_layout Standard
@@ -8565,6 +8565,12 @@ Filters for binary images
 \end_layout
 
 \begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Binary-Image-Filters"
+
+\end_inset
+
 Several functions are devoted to the processing of binary images.
  Fig.
 \begin_inset space ~
@@ -8902,7 +8908,7 @@ skeleton
 
 \end_inset
 
- of a binary image (Fig.
+ of a binary image or label map image (Fig.
 \begin_inset space ~
 \end_inset
 
@@ -9011,7 +9017,7 @@ name "fun:imConvexImage"
 
 \end_inset
 
-Computes smallest convex image
+Computes the smallest convex image
 \begin_inset Index idx
 range none
 pageformat default
@@ -11278,7 +11284,7 @@ imRemoveBorderRegions
 \end_layout
 
 \begin_layout Standard
-Removes the regions on the border of a 2D/3D label image.
+Removes the regions on the border of a 2D/3D label map image.
  This operation is also known as 
 \begin_inset Quotes eld
 \end_inset
@@ -11300,7 +11306,7 @@ kill borders
 \end_inset
 
 .
- It is possible to specify which on which borders the regions will be removed:
+ It is possible to specify which borders the regions will be removed from:
 \begin_inset listings
 inline false
 status open
@@ -12864,6 +12870,12 @@ Centroid and bounding shapes
 \end_layout
 
 \begin_layout Standard
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Centroid-and-Bounding-Boxes"
+
+\end_inset
+
 The centroid and the bounding box are convenient tools to quickly describe the location of 2D or 3D regions.
 \end_layout
 
@@ -13572,7 +13584,7 @@ equivalent ellipsoid
 \begin_inset Index idx
 range none
 pageformat default
-status open
+status collapsed
 
 \begin_layout Plain Layout
 
@@ -14528,6 +14540,141 @@ Computes geodesic diameter of region(s) within a 3D binary or label image.
 \end_layout
 
 \begin_layout Subsection
+Thickness
+\end_layout
+
+\begin_layout Standard
+The thickness is also a convenient measure to describe a region.
+ It may be evaluated by the diameter of the largest inscribed circle (see section
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:Centroid-and-Bounding-Boxes"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+).
+ This method however often over-estimates the thickness,
+ as it measures thickness at the largest point within the region.
+\end_layout
+
+\begin_layout Minisec
+imAverageThickness
+\begin_inset Index ind
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+averageThickness
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+@
+\end_layout
+
+\end_inset
+
+imAverageThickness
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Computes the average thickness
+\begin_inset Index idx
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+average thickness
+\end_layout
+
+\end_inset
+
+
+\begin_inset Index idx
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+thickness
+\end_layout
+
+\end_inset
+
+ of the region(s) within a binary image or a label map image.
+ The average thickness is obtained by first computing the skeleton of the region(s) (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Binary-Image-Filters"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "range"
+
+\end_inset
+
+),
+ and then to measure for each pixel of the skeleton the distance to the closest background point in the original image (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Distance-Maps"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "range"
+
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Subsection
 Quantification by shape indices
 \end_layout
 
@@ -14543,7 +14690,7 @@ of regions independently of their location,
 \begin_inset Index idx
 range none
 pageformat default
-status open
+status collapsed
 
 \begin_layout Plain Layout
 shape index
@@ -14605,7 +14752,7 @@ imConvexity
 \begin_inset Index ind
 range none
 pageformat default
-status collapsed
+status open
 
 \begin_layout Plain Layout
 
